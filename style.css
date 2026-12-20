@@ -244,16 +244,17 @@ section { padding: 60px 0; }
   background: var(--card-hover);
 }
 .fav-icon {
-  font-size: 1.7rem;
   width: 52px;
   height: 52px;
   display: grid;
   place-items: center;
   border-radius: 13px;
+  color: var(--accent);
   background: rgba(34, 211, 238, 0.08);
   border: 1px solid rgba(34, 211, 238, 0.20);
   margin-bottom: 16px;
 }
+.fav-icon svg { width: 25px; height: 25px; }
 .fav-card h3 { font-size: 1.25rem; color: var(--text); margin-bottom: 14px; }
 .fav-list { list-style: none; display: flex; flex-direction: column; gap: 9px; }
 .fav-list li {
